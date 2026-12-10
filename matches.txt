@@ -1,5 +1,9 @@
 # Add new matches at the top. Leave a blank line between matches.
 
+2026-12-09
+Red (11): Ahmed, Alireza, Bernard Hugh-Kong, Daniel Bradburn, Hassan El Azzouzi, Nik 
+Blue (14): André Alves, Dominic Gomez, James, Manzur Mukhitdinov, Martin Rutrle, Robin Schreur
+
 2026-12-02
 Red (8): André Alves, Andrea, Hassan El Azzouzi, James, Marcos, Robin Schreur
 Blue (12): Ahmed, Manzur Mukhitdinov, Mattia, Maurizio Perino, Nik, Yannis Zervos
